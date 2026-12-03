@@ -1,0 +1,19 @@
+{
+  "owner": {
+    "username": "YOUR_GITHUB_USERNAME",
+    "email": "YOUR_EMAIL"
+  },
+  "records": {
+    "A": [
+      "147.185.221.18"
+    ],
+    "SRV": [
+      {
+        "priority": 0,
+        "weight": 5,
+        "port": 19482,
+        "target": "mc.yourname.is-a.dev"
+      }
+    ]
+  }
+}
